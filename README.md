@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Hasibul Alam 👋
 
-<!--
-**hasibulalam013/hasibulalam013** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science undergraduate at **BRAC University** focused on building scalable software systems, computer vision tools, and practical web applications. 
 
-Here are some ideas to get you started:
+Currently looking for **Software Engineering Internships** and open-source collaborations.
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+* **Languages:** Java, JavaScript, Python, SQL, HTML/CSS
+* **Frameworks & Libraries:** 
+* **Tools & Platforms:** Git, GitHub, Linux (Arch/Fedora/Ubuntu), MySQL
+
+---
+
+### 🚀 Featured Projects
+
+**[Biggan Bari — Offline Bangla Science Lab](LINK_TO_REPO)**  
+*Interactive virtual lab platform built with Team NexArc for Bangladeshi students.*
+* Built offline-first interactive physics experiments (including a Vernier caliper simulation) with localized Bangla/English UI and custom 2.5D visual assets.
+* Focused on clean state management, lightweight rendering, and accessibility for low-bandwidth environments.
+
+
+---
+
+### 🏆 Achievements & Activities
+* **2026 Aethermind The National Innovation Challenge** — Mars Finale Participant
+* **BRAC University Esports Club** — Assistant Director of IT
+
+---
+
+### 📊 GitHub Activity
+![Hasibul's GitHub stats](https://github-readme-stats.vercel.app/api?username=AlamHasibul&show_icons=true&theme=default&hide_border=true)
