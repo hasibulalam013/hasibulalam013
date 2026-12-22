@@ -27,5 +27,5 @@ Computer Science undergraduate at **BRAC University** focused on building scalab
 
 ---
 
-### 📊 GitHub Activity
-![Hasibul's GitHub stats](https://github-readme-stats.vercel.app/api?username=AlamHasibul&show_icons=true&theme=default&hide_border=true)
+### GitHub Activity
+![Hasibul's GitHub stats](https://github-readme-stats.vercel.app/api?username=hasibulalam013&show_icons=true&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff)
