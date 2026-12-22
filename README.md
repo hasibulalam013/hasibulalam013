@@ -13,7 +13,7 @@ Computer Science undergraduate at **BRAC University** focused on building scalab
 
 ### 🚀 Featured Projects
 
-**[Biggan Bari — Offline Bangla Science Lab](LINK_TO_REPO)**  
+**[Biggan Bari — Offline Bangla Science Lab](https://github.com/M-A-Lopa/biggan-bari-A-Science-Lab-in-Every-Home-.git)**  
 *Interactive virtual lab platform built with Team NexArc for Bangladeshi students.*
 * Built offline-first interactive physics experiments (including a Vernier caliper simulation) with localized Bangla/English UI and custom 2.5D visual assets.
 * Focused on clean state management, lightweight rendering, and accessibility for low-bandwidth environments.
