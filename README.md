@@ -18,13 +18,10 @@ Computer Science undergraduate at **BRAC University** focused on building scalab
 * Built offline-first interactive physics experiments (including a Vernier caliper simulation) with localized Bangla/English UI and custom 2.5D visual assets.
 * Focused on clean state management, lightweight rendering, and accessibility for low-bandwidth environments.
 
-
-### [OffBitTechDeals — Bangladesh Tech Price Tracker](https://github.com/hasibulalam013/OffBitTechDeals)
-Web app for comparing tech product prices, specs, and live stock status across Star Tech, Ryans Computers, and TechLand BD.
-
-- Built with Next.js covering Laptops, PC Components, Gadgets, and Consoles, with store-level price comparisons inside product detail views.
-- Designed for automated daily price and stock syncing alongside a dynamic admin panel for managing sponsored stores.
-
+**[OffBitTechDeals — Bangladesh Tech Price Tracker](https://github.com/hasibulalam013/OffBitTechDeals)**
+*Web app for comparing tech product prices, specs, and live stock status across Star Tech, Ryans Computers, and TechLand BD.*
+* Built with Next.js covering Laptops, PC Components, Gadgets, and Consoles, with store-level price comparisons inside product detail views.
+* Designed for automated daily price and stock syncing alongside a dynamic admin panel for managing sponsored stores.
 
 ---
 
