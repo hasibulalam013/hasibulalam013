@@ -19,6 +19,13 @@ Computer Science undergraduate at **BRAC University** focused on building scalab
 * Focused on clean state management, lightweight rendering, and accessibility for low-bandwidth environments.
 
 
+### [OffBitTechDeals — Bangladesh Tech Price Tracker](https://github.com/hasibulalam013/OffBitTechDeals)
+Web app for comparing tech product prices, specs, and live stock status across Star Tech, Ryans Computers, and TechLand BD.
+
+- Built with Next.js covering Laptops, PC Components, Gadgets, and Consoles, with store-level price comparisons inside product detail views.
+- Designed for automated daily price and stock syncing alongside a dynamic admin panel for managing sponsored stores.
+
+
 ---
 
 ### 🏆 Achievements & Activities
